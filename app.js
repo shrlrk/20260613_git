@@ -83,6 +83,21 @@ document.addEventListener('DOMContentLoaded', () => {
   <h4>Elegance & Prestige</h4>
   <p>정제된 블랙 흑연 시트와...</p>
 </div>`
+    },
+    ghibli: {
+      bodyClass: 'theme-ghibli',
+      badge: 'GHIBLI CLASSIC',
+      title: '언덕 위의 노란 우체통',
+      desc: '햇살 가득한 풀밭과 산들바람이 불어오는 지브리 특유의 감성. 아날로그 잉크 펜선과 두툼한 2D 그림자 레이어로 포근한 동화 속 이야기를 연출합니다.',
+      name: '토토로 아저씨',
+      role: 'Forest Guardian',
+      avatar: 'https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&q=80&w=400',
+      code: `<!-- Ghibli Classic Theme Coated -->
+<div class="vibe-coated theme-ghibli">
+  <div class="card-badge">GHIBLI CLASSIC</div>
+  <h4>언덕 위의 노란 우체통</h4>
+  <p>햇살 가득한 풀밭과...</p>
+</div>`
     }
   };
 
@@ -206,6 +221,23 @@ document.addEventListener('DOMContentLoaded', () => {
     if (lowerText.includes('소박') || lowerText.includes('미니멀') || lowerText.includes('조용한') || lowerText.includes('eco') || lowerText.includes('숲')) {
       saturation = 35; // Sage/muted tone
       lightness = 60;
+    }
+    if (lowerText.includes('지브리') || lowerText.includes('동화') || lowerText.includes('만화') || lowerText.includes('토토로')) {
+      return {
+        bg: '#fdfaf4',
+        accent1: '#ffb900',
+        accent2: '#38b000',
+        border: 'rgba(108, 88, 76, 0.2)',
+        cardBg: '#ffffff',
+        cardBlur: '0px',
+        cardBorder: '3px solid #4a3c31',
+        cardShadow: '6px 6px 0px #4a3c31',
+        textMain: '#3d2f26',
+        textMuted: '#7f6a5b',
+        fontTitle: "'Jua', sans-serif",
+        promptTitle: 'Cozy Ghibli Story',
+        promptDesc: `"${text}"에서 완성된 아기자기한 동화 레이아웃입니다. 아늑한 손그림 느낌이 코팅되었습니다.`
+      };
     }
     if (lowerText.includes('럭셔리') || lowerText.includes('골드') || lowerText.includes('금빛') || lowerText.includes('명품')) {
       // Gold tones

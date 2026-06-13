@@ -76,6 +76,23 @@ body.theme-dark-luxury {
   --font-family-body: 'Outfit', 'Noto Sans KR', sans-serif;
 }
 
+/* 5. Studio Ghibli Classic Theme */
+body.theme-ghibli {
+  --bg-primary: #fdfaf4;
+  --bg-secondary: rgba(246, 240, 226, 0.95);
+  --accent-1: #ffb900;
+  --accent-2: #38b000;
+  --text-main: #3d2f26;
+  --text-muted: #7f6a5b;
+  --border-color: rgba(108, 88, 76, 0.2);
+  --card-bg: #ffffff;
+  --card-blur: 0px;
+  --card-border: 3px solid #4a3c31;
+  --card-shadow: 6px 6px 0px #4a3c31;
+  --font-family-title: 'Jua', 'Noto Sans KR', sans-serif;
+  --font-family-body: 'Jua', 'Noto Sans KR', sans-serif;
+}
+
 /* Base Styles */
 * {
   box-sizing: border-box;
@@ -502,6 +519,7 @@ a {
 .vibe-dot.aurora { background: linear-gradient(135deg, #ff84eb, #4facfe); }
 .vibe-dot.forest { background: linear-gradient(135deg, #a3e0c9, #678a7c); }
 .vibe-dot.gold { background: linear-gradient(135deg, #dfba73, #9a7c44); }
+.vibe-dot.ghibli-sun { background: linear-gradient(135deg, #ffc93c, #26de81); }
 
 .vibe-name {
   font-size: 15px;
