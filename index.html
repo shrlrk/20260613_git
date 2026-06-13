@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vibe Coating - 코딩보다 쉬운 코팅, AI 비주얼 스타일링 솔루션</title>
+  <meta name="description" content="AI 기반 웹 스타일링 솔루션 Vibe Coating. 자연어 프롬프트와 클릭 한 번으로 평범한 웹에 사이버펑크, 글래스모피즘, 미니멀리즘 등 프리미엄 감성(Vibe)을 코팅하세요.">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <!-- CSS Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-cyberpunk"> <!-- Default theme class -->
+
+  <!-- Ambient background glow elements -->
+  <div class="bg-glow-container">
+    <div class="bg-glow glow-1" id="main-glow-1"></div>
+    <div class="bg-glow glow-2" id="main-glow-2"></div>
+    <div class="bg-glow-grid"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-container">
+      <a href="#" class="logo">
+        <div class="logo-dot"></div>
+        <span class="logo-text">Vibe<span class="highlight-text">Coating</span></span>
+      </a>
+      
+      <nav class="nav">
+        <a href="#features" class="nav-link">주요 기능</a>
+        <a href="#sandbox" class="nav-link">실시간 체험</a>
+        <a href="#how-it-works" class="nav-link">작동 원리</a>
+        <a href="#pricing" class="nav-link">SDK 문서</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#sandbox" class="btn btn-sm btn-outline">체험해보기</a>
+        <a href="#pricing" class="btn btn-sm btn-primary">SDK 시작하기</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-container">
+        <div class="badge-container">
+          <span class="hero-badge">✨ AI Visual Transformation Engine</span>
+        </div>
+        <h1 class="hero-title">
+          코딩(Coding)보다<br>
+          쉬운 <span class="gradient-text">코팅(Coating)</span>
+        </h1>
+        <p class="hero-subtitle">
+          밋밋한 레이아웃에 완벽한 비주얼 감성(Vibe)을 입히세요.<br>
+          AI가 설계한 테마와 애니메이션을 클래스 한 줄로 적용하는 차세대 디자인 토큰 솔루션.
+        </p>
+        
+        <div class="hero-buttons">
+          <a href="#sandbox" class="btn btn-lg btn-primary">실시간 바이브 코팅 체험</a>
+          <a href="#pricing" class="btn btn-lg btn-secondary">
+            <svg class="btn-icon" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            SDK 다운로드
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-value">100ms</div>
+            <div class="stat-label">즉각적인 스타일 코팅</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">4+</div>
+            <div class="stat-label">기본 테마 프리셋</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">12.5 KB</div>
+            <div class="stat-label">초경량 라이브러리</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sandbox Section (Live Interactive transformation) -->
+    <section id="sandbox" class="sandbox-section">
+      <div class="section-header">
+        <h2 class="section-title-sub">LIVE DEMO</h2>
+        <h3 class="section-title-main">분위기를 클릭해 보세요</h3>
+        <p class="section-desc">버튼을 클릭하면 Vibe Coating이 웹페이지와 카드 컴포넌트에 즉시 새 옷을 입힙니다.</p>
+      </div>
+
+      <div class="sandbox-container">
+        <!-- Vibe Selectors (Left Panel) -->
+        <div class="sandbox-control">
+          <div class="control-header">
+            <h4>바이브 스타일 선택</h4>
+            <span class="control-status">Active Engine: Online</span>
+          </div>
+          <div class="vibe-buttons">
+            <button class="vibe-btn active" data-vibe="cyberpunk">
+              <span class="vibe-dot cyan-purple"></span>
+              <span class="vibe-name">사이버펑크 네온</span>
+              <span class="vibe-desc">Cyberpunk Neon</span>
+            </button>
+            <button class="vibe-btn" data-vibe="glassmorphism">
+              <span class="vibe-dot aurora"></span>
+              <span class="vibe-name">글래스모피즘 오로라</span>
+              <span class="vibe-desc">Glassmorphism Aurora</span>
+            </button>
+            <button class="vibe-btn" data-vibe="eco-minimal">
+              <span class="vibe-dot forest"></span>
+              <span class="vibe-name">에코 포레스트 미니멀</span>
+              <span class="vibe-desc">Eco Forest Minimal</span>
+            </button>
+            <button class="vibe-btn" data-vibe="dark-luxury">
+              <span class="vibe-dot gold"></span>
+              <span class="vibe-name">골드 & 다크 럭셔리</span>
+              <span class="vibe-desc">Gold & Dark Luxury</span>
+            </button>
+          </div>
+
+          <!-- Sandbox Live Prompt Code Editor -->
+          <div class="sandbox-prompt-box">
+            <label for="prompt-input">💡 AI 바이브 커스텀 프롬프트</label>
+            <div class="prompt-input-wrapper">
+              <input type="text" id="prompt-input" placeholder="예: '몽환적인 노을빛과 살랑이는 바람 느낌'" value="사이버펑크 해커톤 분위기, 화려한 보라색과 하늘색 네온 광원">
+              <button id="btn-custom-prompt">적용</button>
+            </div>
+            <p class="prompt-help">자연어로 스타일을 입력하면 Vibe Coating AI가 즉시 새로운 테마 토큰을 렌더링합니다.</p>
+          </div>
+        </div>
+
+        <!-- Live Preview Canvas & Output Code (Right Panel) -->
+        <div class="sandbox-preview">
+          <!-- Canvas Wrapper -->
+          <div class="preview-canvas-wrapper">
+            <!-- Coating animation bar effect -->
+            <div class="coating-scan-bar" id="scan-bar"></div>
+            
+            <!-- Target Card to be Coated -->
+            <div class="preview-card" id="target-card">
+              <div class="card-glow-bg"></div>
+              
+              <div class="card-header-vibe">
+                <div class="card-badge">VIBE COATED</div>
+                <div class="card-date">2026. 06. 13</div>
+              </div>
+              
+              <div class="card-body-vibe">
+                <h4 class="card-main-title">AI Vibe Engine 3.5</h4>
+                <p class="card-main-desc">
+                  자연어로 표현한 모든 감성이 CSS 변수와 마이크로 애니메이션으로 코팅되어 화면에 생생하게 흐릅니다.
+                </p>
+              </div>
+              
+              <div class="card-footer-vibe">
+                <div class="designer-profile">
+                  <div class="designer-avatar" id="designer-avatar-img"></div>
+                  <div class="designer-info">
+                    <div class="designer-name" id="designer-name-txt">안드레이 카파시</div>
+                    <div class="designer-role">Lead AI Evangelist</div>
+                  </div>
+                </div>
+                
+                <div class="card-action-btn">
+                  <span class="action-btn-text">자세히 보기</span>
+                  <svg class="action-btn-icon" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Code Viewer -->
+          <div class="code-viewer-wrapper">
+            <div class="code-viewer-header">
+              <span class="code-dot red"></span>
+              <span class="code-dot yellow"></span>
+              <span class="code-dot green"></span>
+              <span class="code-title">HTML & CSS 적용 예시</span>
+            </div>
+            <div class="code-viewer-content">
+              <pre><code id="code-output">&lt;!-- Vibe Coating SDK 적용 --&gt;
+&lt;<span class="code-tag">div</span> <span class="code-attr">class</span>=<span class="code-val">"vibe-coated cyberpunk-neon"</span>&gt;
+  &lt;<span class="code-tag">h4</span>&gt;AI Vibe Engine 3.5&lt;/<span class="code-tag">h4</span>&gt;
+  &lt;<span class="code-tag">p</span>&gt;자연어로 표현한 모든 감성이...&lt;/<span class="code-tag">p</span>&gt;
+&lt;/<span class="code-tag">div</span>&gt;</code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+      <div class="section-header">
+        <h2 class="section-title-sub">KEY FEATURES</h2>
+        <h3 class="section-title-main">바이브 코팅의 독보적 기능</h3>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+          </div>
+          <h4>AI Vibe Synthesis (자연어 감성 해석)</h4>
+          <p>
+            디자이너나 개발자가 명확한 수치를 몰라도 "따뜻하고 아늑한 우디 계열"과 같이 감각적으로 설명하면 AI가 HSL 팔레트와 최적의 그림자(Shadow), 서체 굵기 토큰을 생성합니다.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+          </div>
+          <h4>One-Click Coat (클래스 기반 코팅)</h4>
+          <p>
+            복잡한 CSS 스타일 시트를 따로 생성할 필요 없이, Vibe SDK를 로드한 뒤 HTML 태그에 클래스명이나 데이터 속성만 붙여주면 고난이도의 인터랙티브 디자인이 즉시 덧씌워집니다.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+          </div>
+          <h4>Micro-Interactions & Physics</h4>
+          <p>
+            마우스 커서의 움직임을 트래킹하는 내부 광원 효과, 자이로스코프 기반의 기울기(Tilt) 애니메이션, 유체 역학적인 백그라운드 등 브라우저 성능을 최적화한 모션 효과가 빌트인되어 있습니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it Works Section -->
+    <section id="how-it-works" class="how-it-works-section">
+      <div class="section-header">
+        <h2 class="section-title-sub">WORKFLOW</h2>
+        <h3 class="section-title-main">분위기를 입히는 3단계 프로세스</h3>
+      </div>
+
+      <div class="steps-container">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h4>감성 프롬프트 작성</h4>
+          <p>원하는 테마 명칭을 선택하거나, 자연어 프롬프트를 활용해 나만의 독창적인 무드(Vibe)를 정의합니다.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h4>비주얼 토큰 실시간 빌드</h4>
+          <p>Vibe Coating 엔진이 웹 접근성 지표와 렌더링 성능을 고려하여 그라데이션, 백드롭 필터, 타이포그래피 토큰을 정교하게 코팅합니다.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h4>한 줄로 코팅 완료</h4>
+          <p>생성된 코드를 웹 페이지에 그대로 복사하거나 API를 연동하여 단 몇 초 만에 세련된 디자인으로 전환합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="cta-card">
+        <div class="cta-glow"></div>
+        <h2>지금 바로 당신의 웹사이트에<br><span class="gradient-text">프리미엄 바이브를 코팅하세요</span></h2>
+        <p>무료 오픈소스 SDK를 활용해 1분 만에 분위기를 뒤바꿀 수 있습니다.</p>
+        <div class="cta-buttons">
+          <a href="#sandbox" class="btn btn-lg btn-primary">지금 코팅해보기 (Free)</a>
+          <a href="#pricing" class="btn btn-lg btn-outline">개발자 문서 읽기</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-logo">
+        <div class="logo-dot"></div>
+        <span>Vibe Coating</span>
+      </div>
+      <p class="copyright">&copy; 2026 Vibe Coating. All rights reserved. Designed for Hackathon 2026.</p>
+      <div class="footer-links">
+        <a href="#">Github</a>
+        <a href="#">NPM</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Link -->
+  <script src="app.js"></script>
+</body>
+</html>
